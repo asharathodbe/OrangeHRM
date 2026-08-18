@@ -19,6 +19,7 @@ Feature: Validate the login feature
 
   @test
   @regression
+  @uat
   Scenario: Login with empty username
     And Provide the password "admin123"
     And Click on the Login button
